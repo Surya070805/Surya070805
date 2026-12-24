@@ -17,7 +17,6 @@
 
 - 📫 How to reach me **suryamitrav@gmail.com**
 
-- 📄 Know about my experiences [https://ibb.co/sv3Z6rnn](https://ibb.co/sv3Z6rnn)
 
 - ⚡ Fun fact **I am a techy and always try to learn new things**
 
