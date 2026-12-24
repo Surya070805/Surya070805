@@ -11,7 +11,7 @@
 
 - 🌱 I’m currently learning **Scikit-learn,Generative AI**
 
-- 👨‍💻 All of my projects are available at [http://datascienceportfol.io/suryamitrav](http://datascienceportfol.io/suryamitrav)
+- 👨‍💻 All of my projects are available at [Portfolio](https://portfolio-ten-pi-pai4jcpgcr.vercel.app/)
 
 - 💬 Ask me about **Python,Power BI,**
 
